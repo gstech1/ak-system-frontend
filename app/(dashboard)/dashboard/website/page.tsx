@@ -1,5 +1,12 @@
 const sections = [
   {
+    title: "Page Editor",
+    description:
+      "Edit text and images on the homepage, product page, projects and company profile. Save drafts, preview changes and publish safely.",
+    href: "/dashboard/website/pages",
+    icon: "✎",
+  },
+  {
     title: "Products",
     description:
       "Add, edit and manage products displayed on the AK Energy website.",

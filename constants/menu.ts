@@ -10,6 +10,7 @@ import {
   Store,
   ShieldCheck,
   ClipboardList,
+  PanelsTopLeft,
 } from "lucide-react";
 
 export const SIDEBAR_MENU = [
@@ -28,6 +29,12 @@ export const SIDEBAR_MENU = [
   {
     section: "WEBSITE",
     items: [
+      {
+        title: "Page Editor",
+        href: "/dashboard/website/pages",
+        icon: PanelsTopLeft,
+        permission: "WEBSITE_MANAGEMENT",
+      },
       {
         title: "Website Products",
         href: "/dashboard/website/products",
